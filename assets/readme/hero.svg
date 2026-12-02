@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>V2C — Voice-to-Code AI Assistant</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1E" />
+      <stop offset="100%" stop-color="#141E36" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#283655" stroke-width="2" />
+
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="280" height="36" rx="18" fill="#172442" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="140" y="24" text-anchor="middle" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">VOICE-FIRST CODING IDE</text>
+
+    <text x="0" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">V2C</text>
+
+    <text x="0" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">Voice-to-Code AI assistant with Blind Mode,</text>
+    <text x="0" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">line-range voice editing, and GitHub export.</text>
+
+    <g transform="translate(0, 236)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="144" height="38" rx="10" fill="#172442" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="72" y="25" text-anchor="middle" fill="#7DD3FC">Gemini AI</text>
+
+      <rect x="158" y="0" width="144" height="38" rx="10" fill="#172442" stroke="#10B981" stroke-width="1.5" />
+      <text x="230" y="25" text-anchor="middle" fill="#6EE7B7">Blind Mode</text>
+
+      <rect x="316" y="0" width="154" height="38" rx="10" fill="#172442" stroke="#A78BFA" stroke-width="1.5" />
+      <text x="393" y="25" text-anchor="middle" fill="#C4B5FD">GitHub Sync</text>
+    </g>
+  </g>
+
+  <!-- Right: Voice Waveform -> Code -->
+  <g transform="translate(656, 48)">
+    <rect x="0" y="0" width="480" height="324" rx="20" fill="#0F172B" stroke="#283655" stroke-width="2" />
+    <text x="28" y="40" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">SPEECH &#8594; CODE PIPELINE</text>
+    <line x1="0" y1="60" x2="480" y2="60" stroke="#283655" stroke-width="1.5" />
+
+    <!-- Waveform bars -->
+    <g transform="translate(48, 92)" fill="#38BDF8">
+      <rect x="0" y="26" width="10" height="28" rx="5" />
+      <rect x="22" y="12" width="10" height="56" rx="5" />
+      <rect x="44" y="4" width="10" height="72" rx="5" />
+      <rect x="66" y="18" width="10" height="44" rx="5" />
+      <rect x="88" y="8" width="10" height="64" rx="5" />
+      <rect x="110" y="22" width="10" height="36" rx="5" />
+      <text x="150" y="46" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">"Edit line 5 to 10..."</text>
+    </g>
+
+    <rect x="28" y="192" width="424" height="62" rx="10" fill="#172442" stroke="#10B981" stroke-width="1.5" />
+    <text x="46" y="229" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">def handler(): # TTS + ZIP + GitHub</text>
+
+    <line x1="0" y1="274" x2="480" y2="274" stroke="#283655" stroke-width="1.5" />
+    <text x="28" y="304" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">Flask · SpeechRecognition · pyttsx3 · PyGithub</text>
+  </g>
+</svg>
